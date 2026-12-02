@@ -1,3 +1,4 @@
+//Descriptivo
 <?php
 session_start();
 
