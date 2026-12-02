@@ -1,3 +1,4 @@
+//KAN-5: Documenta captura obligatoria de reporte técnico al cerrar
 <?php
 session_start();
 
