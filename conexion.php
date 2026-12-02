@@ -1,3 +1,4 @@
+//KAN-6-notificaciones-estado
 <?php
 
 $host     = "localhost";
