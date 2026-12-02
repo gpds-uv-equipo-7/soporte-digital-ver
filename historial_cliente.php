@@ -1,3 +1,4 @@
+// Módulo de consulta de historial de servicios por cliente
 <?php
 session_start();
 
