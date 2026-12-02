@@ -95,3 +95,4 @@ if (isset($_POST['login'])) {
 
 </body>
 </html>
+<!--REVISADO-- debiera agarrar un index.html>
